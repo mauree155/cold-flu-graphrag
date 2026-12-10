@@ -10,7 +10,7 @@ from google.genai import types
 
 st.set_page_config(page_title="Cold and Flu Checker", page_icon="💊", layout="wide")
 
-MODELS = ["gemini-3.1-flash-lite", "gemini-2.5-flash"]
+MODELS = ["gemini-3.1-flash-lite", "gemini-3.5-flash"]
 EMBED_MODELS = ["gemini-embedding-001", "text-embedding-004"]
 MAX_QUESTIONS = 10
 SHOW_REASONS = True
